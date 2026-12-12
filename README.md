@@ -162,24 +162,39 @@ Monte Carlo engine exploring stopping-time optimization and secretary problems, 
 ### 📐 Mathematics
 
 ![Probability](https://img.shields.io/badge/Probability-0EA5E9?style=for-the-badge)
-![Optimization](https://img.shields.io/badge/Optimization-2563EB?style=for-the-badge)
 ![Statistics](https://img.shields.io/badge/Statistics-7C3AED?style=for-the-badge)
+![Convex Optimization](https://img.shields.io/badge/Convex_Optimization-2563EB?style=for-the-badge)
 ![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-9333EA?style=for-the-badge)
+![Stochastic Processes](https://img.shields.io/badge/Stochastic_Processes-0891B2?style=for-the-badge)
+![Monte Carlo](https://img.shields.io/badge/Monte_Carlo_Methods-0F766E?style=for-the-badge)
+
+### 📊 Data Science & Machine Learning
+
+![Supervised ML](https://img.shields.io/badge/Supervised_ML-16A34A?style=for-the-badge)
+![Time Series Analysis](https://img.shields.io/badge/Time_Series_Analysis-0EA5E9?style=for-the-badge)
+![Econometrics](https://img.shields.io/badge/Econometrics-6366F1?style=for-the-badge)
+![Fraud Detection](https://img.shields.io/badge/Fraud_Detection-EF4444?style=for-the-badge)
+![Model Validation](https://img.shields.io/badge/Model_Validation-F59E0B?style=for-the-badge)
 
 ### 💻 Programming
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
+### 🔬 Libraries & Tools
+
+![NumPy](https://img.shields.io/badge/NumPy-0F766E?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-4C1D95?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
+![statsmodels](https://img.shields.io/badge/statsmodels-4C1D95?style=for-the-badge)
+
 ### 🤖 AI / Systems
 
 ![LangChain](https://img.shields.io/badge/LangChain-0F766E?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-0891B2?style=for-the-badge)
-
-### 📊 Scientific Computing
-
-![NumPy](https://img.shields.io/badge/NumPy-0F766E?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-4C1D95?style=for-the-badge&logo=pandas&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-EC4899?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 </div>
 
@@ -197,4 +212,5 @@ Monte Carlo engine exploring stopping-time optimization and secretary problems, 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mayankasnora/Mayankasnora/output/github-contribution-grid-snake-dark.svg" />
 </p>
+
 
