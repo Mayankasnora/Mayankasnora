@@ -46,7 +46,7 @@
 
 ---
 
-# 📚 Research / Quant Interests
+# 📚 Interests
 
 <p align="center">
 
