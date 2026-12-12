@@ -59,60 +59,90 @@
 ---
 
 # 🛠️ Featured Projects
-
+ 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 🧠 Probabilistic Strategy Engine
-
-Stochastic decision framework using Bayesian reasoning and uncertainty-aware simulations.
-
+ 
+### 🔍 [PayU Sleeper Syndicate Detection](https://github.com/Mayankasnora/PayU-Sleeper-Syndicate-Detection)
+ 
+Detecting illegal-betting merchants on a payments platform using ML models, synthetic data and out-of-time validation. Built for the CSITM IIM Bangalore x PayU challenge.
+ 
 <br>
-
-<img src="https://img.shields.io/badge/Focus-Bayesian%20Reasoning-8B5CF6?style=flat-square"/>
-
+ 
+<img src="https://img.shields.io/badge/Focus-Fraud%20Detection-EF4444?style=flat-square"/>
+ 
 </td>
-
+ 
 <td width="50%" valign="top">
-
-### 📈 Optimal Stopping Simulation
-
-Monte Carlo engine exploring stopping-time optimization and secretary problems.
-
+ 
+### ✈️ [Delhi IGI Airport Traffic Forecast](https://github.com/Mayankasnora/igi-airport-traffic-forecast)
+ 
+Forecasting monthly passengers, flights and freight with statistical + ML models (statsmodels, LightGBM) and capacity scenarios to FY2034-35.
+ 
 <br>
-
-<img src="https://img.shields.io/badge/Focus-Monte%20Carlo-06B6D4?style=flat-square"/>
-
+ 
+<img src="https://img.shields.io/badge/Focus-Time%20Series%20Forecasting-0EA5E9?style=flat-square"/>
+ 
 </td>
 </tr>
-
+ 
 <tr>
 <td width="50%" valign="top">
-
-### 🤖 EduTutor
-
-Reflection-loop tutoring agent built using LangGraph adaptive workflows.
-
+ 
+### 🤖 [Government Forms AI Agent](https://github.com/manikantaperumalla2007/AWS)
+ 
+AI agent that navigates government websites to extract information and auto-fill forms. Team project for an AWS-hosted competition.
+ 
 <br>
-
-<img src="https://img.shields.io/badge/AI-LangGraph%20Agents-EC4899?style=flat-square"/>
-
+ 
+<img src="https://img.shields.io/badge/AI-Agents%20%26%20Automation-EC4899?style=flat-square"/>
+ 
 </td>
-
+ 
 <td width="50%" valign="top">
-
-### 🗳️ Election Clustering Analysis
-
-Unsupervised learning pipeline for regional voting behavior analysis.
-
+ 
+### 🏭 AMF Business Dashboard
+ 
+Live system for my fabrication business: transactions, interactive MIS reports, inventory, debtors and WhatsApp voice-note ordering.
+ 
 <br>
-
-<img src="https://img.shields.io/badge/ML-Unsupervised%20Learning-22C55E?style=flat-square"/>
-
+ 
+<img src="https://img.shields.io/badge/Live-In%20Production-22C55E?style=flat-square"/>
+ 
+</td>
+</tr>
+ 
+<tr>
+<td width="50%" valign="top">
+ 
+### 🌐 [Upbhokta Panchayat](https://upbhoktapanchayat.com)
+ 
+Consumer-education portal designed and built for an NGO, live on the web.
+ 
+<br>
+ 
+<img src="https://img.shields.io/badge/Live-NGO%20Website-F59E0B?style=flat-square"/>
+ 
+</td>
+ 
+<td width="50%" valign="top">
+ 
+### 📈 [Optimal Stopping Simulation](https://github.com/Mayankasnora/Optimal-Stopping-Simulation)
+ 
+Monte Carlo engine exploring stopping-time optimization and secretary problems, compared against theory.
+ 
+<br>
+ 
+<img src="https://img.shields.io/badge/Focus-Monte%20Carlo-06B6D4?style=flat-square"/>
+ 
 </td>
 </tr>
 </table>
+ 
+<p align="center">
+  <sub>More: <a href="https://github.com/Mayankasnora/Gambler-s-Ruin-Simulation">Gambler's Ruin</a> · <a href="https://github.com/Mayankasnora/-Election-Clustering-Analysis">Election Clustering</a> · <a href="https://github.com/Mayankasnora/diamond-pricing-analysis">Diamond Pricing</a></sub>
+</p>
 
 ---
 
